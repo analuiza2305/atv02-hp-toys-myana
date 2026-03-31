@@ -1,0 +1,18 @@
+<div class="container mt-5">
+  <div class="row">
+    <div class="col-sm-6 text-center">
+      <img [src]="funko?.foto" class="img-thumbnail shadow" alt="Foto do Funko" style="width:80%">
+    </div>
+    <div class="col-sm-6 p-4">
+      <h1 class="display-4 fw-bold">{{funko?.nome}}</h1>
+      <hr>
+      <h3 class="text-danger">Preço: R$ {{funko?.preco}}</h3>
+      <p class="mt-4 lead">{{funko?.desc}}</p>
+
+      <div class="mt-5">
+        <button class="btn btn-success btn-lg me-2">Comprar Agora</button>
+        <button routerLink="/vitrine" class="btn btn-secondary btn-lg">Voltar</button>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,18 @@
+.card-hover {
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.card-hover:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(255, 117, 143, 0.2) !important;
+}
+
+.rounded-5 {
+  border-radius: 2rem !important;
+}
+
+.logo-fofa {
+  color: #740001;
+  font-weight: 700;
+}
